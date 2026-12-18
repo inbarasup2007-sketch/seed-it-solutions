@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:21:53.750Z",
+  "lastSynced": "2026-12-18T09:30:37.970Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -180,6 +180,25 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:21:53.750Z"
+    },
+    "Q0.13": {
+      "questionId": "Q0.13",
+      "title": "Area of a Circle",
+      "slug": "basic-level-0-datatypes-13",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T09:30:37.970Z"
     }
   },
   "projects": []
