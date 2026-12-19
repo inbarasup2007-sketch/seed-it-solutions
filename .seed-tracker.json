@@ -1,5 +1,6 @@
 {
   "version": "2.0.0",
+  "lastSynced": "2026-12-19T03:49:59.929Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -262,8 +263,26 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
       "lastSolvedAt": "2026-12-18T14:33:11.297Z"
+    },
+    "Q0.16": {
+      "questionId": "Q0.16",
+      "title": "Zero Padded Integer Formatting",
+      "slug": "basic-level-0-datatypes-16",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.16-zero-padded-integer-formatting",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-19T03:49:59.929Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T14:33:11.297Z"
+  "projects": []
 }
