@@ -4,17 +4,18 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-25%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-15-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-10-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-26%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-15-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-11-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ### Languages Breakdown
 
-- **PYTHON**: 15 solutions
+- **PYTHON**: 16 solutions
 - **CODE**: 10 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-29 | [Q0.174 - Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) |
 | 2026-12-29 | [Q0.233 - Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) |
 | 2026-12-28 | [Q0.278 - Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) |
 | 2026-12-24 | [Q0.268 - Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) | Level 1 | General | `Easy` | python | [View](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) |
@@ -39,12 +40,11 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 | 2026-12-16 | [Q0.4 - Print Literal Backslash](./Problems/Level-1/Math/Q0.4-print-literal-backslash) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.4-print-literal-backslash) |
 | 2026-12-16 | [Q0.3 - Print Percent Symbols](./Problems/Level-1/Math/Q0.3-print-percent-symbols) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.3-print-percent-symbols) |
 | 2026-12-16 | [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) |
-| 2026-12-16 | [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) |
 
 ## Problem Index by Level
 
 <details open>
-<summary><b>Level 1 (24 Problems)</b></summary>
+<summary><b>Level 1 (25 Problems)</b></summary>
 
 - [Q0.1 — Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) `Beginner` · python
 - [Q0.2 — Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) `Beginner` · python
@@ -67,6 +67,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.77 — Reverse Number Triangle Pattern](./Problems/Level-1/General/Q0.77-reverse-number-triangle-pattern) `Easy` · python
 - [Q0.148 — Descending Consecutive Sequence from Total Sum](./Problems/Level-1/General/Q0.148-descending-consecutive-sequence-from-total-sum) `Easy` · python
 - [Q0.152 — Average of Array Elements](./Problems/Level-1/General/Q0.152-average-of-array-elements) `Easy` · python
+- [Q0.174 — Find Maximum Digit in a Number](./Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number) `Easy` · python
 - [Q0.233 — Count Elements Greater Than All Prior Elements](./Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements) `Easy` · python
 - [Q0.268 — Swap First and Last Words in Sentence](./Problems/Level-1/General/Q0.268-swap-first-and-last-words-in-sentence) `Easy` · python
 - [Q0.278 — Reverse Odd Length Words in Sentence](./Problems/Level-1/General/Q0.278-reverse-odd-length-words-in-sentence) `Easy` · python
